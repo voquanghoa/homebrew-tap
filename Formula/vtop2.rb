@@ -1,25 +1,25 @@
 class Vtop2 < Formula
   desc "A graphical activity monitor for the command line, inspired by vtop"
   homepage "https://github.com/voquanghoa/vtop2#readme"
-  version "0.1.2"
+  version "0.1.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/voquanghoa/vtop2/releases/download/v0.1.2/vtop2-aarch64-apple-darwin.tar.xz"
-      sha256 "1eb5a016ae83e406b7e394b6eea7c3dfb00b9c4ae62b0d8627c32bbbe03e06d4"
+      url "https://github.com/voquanghoa/vtop2/releases/download/v0.1.3/vtop2-aarch64-apple-darwin.tar.xz"
+      sha256 "734be2df533c24d81bbfe1a30f0490c01a0e4e413eb42ea63b76086d6b98b8f4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/voquanghoa/vtop2/releases/download/v0.1.2/vtop2-x86_64-apple-darwin.tar.xz"
-      sha256 "670f47b9ad3f0089c37cb23ca3c4b3711c2fe76cc2862992ba27ba13082414de"
+      url "https://github.com/voquanghoa/vtop2/releases/download/v0.1.3/vtop2-x86_64-apple-darwin.tar.xz"
+      sha256 "dc87bd347b5b0d9c46115471b1e3b2ab11cb7ed6cabc722851c75a5e5b9f0a14"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/voquanghoa/vtop2/releases/download/v0.1.2/vtop2-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "e93065ba25a020343a5a6b876a201b704699ce5013305c40e4700099fa8394a5"
+      url "https://github.com/voquanghoa/vtop2/releases/download/v0.1.3/vtop2-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "dce75ebe9748709942002642254db327ba55017636bb2c637f1a7ca2ab635f9e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/voquanghoa/vtop2/releases/download/v0.1.2/vtop2-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "28a874044bede06913ea31ae25912395c0b2a670e03ff706e69f454d0bd6555f"
+      url "https://github.com/voquanghoa/vtop2/releases/download/v0.1.3/vtop2-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "f03a3f8898ba9bb45aeecf901b192ec4358dad2205b39d43c99e03fd3649c6e3"
     end
   end
   license "MIT"
